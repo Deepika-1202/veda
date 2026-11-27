@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#35070e">
+    <meta name="description" content="A little birthday surprise made from a lifetime of lovely memories.">
+    <title>A Birthday Made of Memories</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script defer src="js/config.js"></script>
+    <script defer src="js/mosaic.js"></script>
+    <script defer src="js/fireworks.js"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+
+    <main class="experience" id="experience">
+      <section class="opening" id="opening" aria-label="Birthday photo surprise">
+        <div class="photo-cloud" id="photo-cloud" aria-hidden="true"></div>
+        <canvas id="tile-flight-canvas" aria-hidden="true"></canvas>
+        <p class="loading-note" id="loading-note" role="status">Finding your favorite moments…</p>
+      </section>
+
+      <section class="birthday-scene" id="birthday-scene" aria-live="polite">
+        <div class="mosaic-frame" id="mosaic-frame">
+          <canvas id="mosaic-canvas" aria-label="A photo mosaic portrait made from family photographs"></canvas>
+          <div class="mosaic-halo" aria-hidden="true"></div>
+        </div>
+        <div class="birthday-copy" id="birthday-copy">
+          <h2 id="birthday-title"></h2>
+          <p class="subtitle" id="birthday-subtitle"></p>
+        </div>
+      </section>
+    </main>
+
+    <div class="music-control" id="music-control">
+      <button class="music-toggle" id="music-toggle" type="button" aria-label="Play birthday music" disabled>
+        <span aria-hidden="true">♫</span>
+      </button>
+      <label class="volume-control" for="music-volume">
+        <span class="sr-only">Music volume</span>
+        <input id="music-volume" type="range" min="0" max="1" step="0.05" value="0.45">
+      </label>
+    </div>
+    <audio id="birthday-audio" preload="auto"></audio>
+  </body>
+</html>
